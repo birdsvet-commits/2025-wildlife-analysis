@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0bb62a4a532b8efde1d1d04de195df29 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_0bb62a4a532b8efde1d1d04de195df29" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_0bb62a4a532b8efde1d1d04de195df29 = L.map(
+                "map_0bb62a4a532b8efde1d1d04de195df29",
+                {
+                    center: [35.551067460000006, 129.30538888857143],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_0bb62a4a532b8efde1d1d04de195df29);
+
+            
+
+        
+    
+            var tile_layer_84c4bd5e4bb582708868b9ddd66eb6c7 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_84c4bd5e4bb582708868b9ddd66eb6c7.addTo(map_0bb62a4a532b8efde1d1d04de195df29);
+        
+    
+            var tile_layer_7da1d48a207da5d94f9e3e6aade8e08f = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_7da1d48a207da5d94f9e3e6aade8e08f.addTo(map_0bb62a4a532b8efde1d1d04de195df29);
+        
+    
+            var marker_cluster_edc733f42c0e7ca77888c14a961069fe = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_9696b90c09a5cf5c6310f898d54ee70c = L.marker(
+                [35.48338889, 129.42366667],
+                {
+}
+            ).addTo(marker_cluster_edc733f42c0e7ca77888c14a961069fe);
+        
+    
+        var popup_fdff7e3145177a87b53b472ad85198fb = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_4228be7d63189c7ce0f8e287b2b1179e = $(`<div id="html_4228be7d63189c7ce0f8e287b2b1179e" style="width: 100.0%; height: 100.0%;"><b>소쩍새</b><br>천연기념물: 324-6<br>접수번호: 2025-0189<br>행정구: 동구<br>발견 주소: 울산광역시 동구 방어동 331-1<br>구조 결과: 방생</div>`)[0];
+                popup_fdff7e3145177a87b53b472ad85198fb.setContent(html_4228be7d63189c7ce0f8e287b2b1179e);
+            
+        
+
+        marker_9696b90c09a5cf5c6310f898d54ee70c.bindPopup(popup_fdff7e3145177a87b53b472ad85198fb)
+        ;
+
+        
+    
+    
+            var marker_961442b7d26a46ece24e8a835a6cc585 = L.marker(
+                [35.5385, 129.25333333],
+                {
+}
+            ).addTo(marker_cluster_edc733f42c0e7ca77888c14a961069fe);
+        
+    
+        var popup_901e233ab292f1d1db2a464e98cd678b = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_547b0b0231b682ac9e4cd4090bb032bd = $(`<div id="html_547b0b0231b682ac9e4cd4090bb032bd" style="width: 100.0%; height: 100.0%;"><b>소쩍새</b><br>천연기념물: 324-6<br>접수번호: 2025-0236<br>행정구: 남구<br>발견 주소: 울산광역시 남구 무거동 570-9<br>구조 결과: 방생</div>`)[0];
+                popup_901e233ab292f1d1db2a464e98cd678b.setContent(html_547b0b0231b682ac9e4cd4090bb032bd);
+            
+        
+
+        marker_961442b7d26a46ece24e8a835a6cc585.bindPopup(popup_901e233ab292f1d1db2a464e98cd678b)
+        ;
+
+        
+    
+    
+            var marker_f658b577fb812c422312b7a7de1c9faf = L.marker(
+                [35.58861111, 129.29391667],
+                {
+}
+            ).addTo(marker_cluster_edc733f42c0e7ca77888c14a961069fe);
+        
+    
+        var popup_dcbaefe674e88b9d89cfd435afd659ce = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_18b56754c4b4e18f4015c542081e9d92 = $(`<div id="html_18b56754c4b4e18f4015c542081e9d92" style="width: 100.0%; height: 100.0%;"><b>소쩍새</b><br>천연기념물: 324-6<br>접수번호: 2025-0239<br>행정구: 중구<br>발견 주소: 울산광역시 중구 성안동 산315-1<br>구조 결과: 안락사</div>`)[0];
+                popup_dcbaefe674e88b9d89cfd435afd659ce.setContent(html_18b56754c4b4e18f4015c542081e9d92);
+            
+        
+
+        marker_f658b577fb812c422312b7a7de1c9faf.bindPopup(popup_dcbaefe674e88b9d89cfd435afd659ce)
+        ;
+
+        
+    
+    
+            var marker_4c95648ccbe1f9c05e2c84b3b4045468 = L.marker(
+                [35.53302778, 129.43136111],
+                {
+}
+            ).addTo(marker_cluster_edc733f42c0e7ca77888c14a961069fe);
+        
+    
+        var popup_f84efdd6ab8eff5988c84e24f6db39b7 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_74743e85de70ed038594f3bee99f0218 = $(`<div id="html_74743e85de70ed038594f3bee99f0218" style="width: 100.0%; height: 100.0%;"><b>소쩍새</b><br>천연기념물: 324-6<br>접수번호: 2025-0245<br>행정구: 동구<br>발견 주소: 울산광역시 동구 서부동 279-15<br>구조 결과: DOA</div>`)[0];
+                popup_f84efdd6ab8eff5988c84e24f6db39b7.setContent(html_74743e85de70ed038594f3bee99f0218);
+            
+        
+
+        marker_4c95648ccbe1f9c05e2c84b3b4045468.bindPopup(popup_f84efdd6ab8eff5988c84e24f6db39b7)
+        ;
+
+        
+    
+    
+            var marker_babaf207234322d8d93b0a032a9d4057 = L.marker(
+                [35.63794444, 129.33894444],
+                {
+}
+            ).addTo(marker_cluster_edc733f42c0e7ca77888c14a961069fe);
+        
+    
+        var popup_0d60ebf1715e24672d8a8738aea23c4c = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_bcf8940f81b5f64fc4e84f4cea7b57a7 = $(`<div id="html_bcf8940f81b5f64fc4e84f4cea7b57a7" style="width: 100.0%; height: 100.0%;"><b>소쩍새</b><br>천연기념물: 324-6<br>접수번호: 2025-0309<br>행정구: 북구<br>발견 주소: 울산광역시 북구 천곡길 51-2<br>구조 결과: 방생</div>`)[0];
+                popup_0d60ebf1715e24672d8a8738aea23c4c.setContent(html_bcf8940f81b5f64fc4e84f4cea7b57a7);
+            
+        
+
+        marker_babaf207234322d8d93b0a032a9d4057.bindPopup(popup_0d60ebf1715e24672d8a8738aea23c4c)
+        ;
+
+        
+    
+    
+            var marker_8dd72379fd52ad0113d0ddd2972c2a6f = L.marker(
+                [35.53216667, 129.29227778],
+                {
+}
+            ).addTo(marker_cluster_edc733f42c0e7ca77888c14a961069fe);
+        
+    
+        var popup_dd6e5b4879ded94a9a8806ea8b434f60 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_4ecc95ca8725658d3e08e159cdec9177 = $(`<div id="html_4ecc95ca8725658d3e08e159cdec9177" style="width: 100.0%; height: 100.0%;"><b>소쩍새</b><br>천연기념물: 324-6<br>접수번호: 2025-0696<br>행정구: 남구<br>발견 주소: 울산광역시 남구 옥동 318<br>구조 결과: 폐사</div>`)[0];
+                popup_dd6e5b4879ded94a9a8806ea8b434f60.setContent(html_4ecc95ca8725658d3e08e159cdec9177);
+            
+        
+
+        marker_8dd72379fd52ad0113d0ddd2972c2a6f.bindPopup(popup_dd6e5b4879ded94a9a8806ea8b434f60)
+        ;
+
+        
+    
+    
+            var marker_3819d1de6dc4e70bffea4a25f6c8301f = L.marker(
+                [35.54383333, 129.10422222],
+                {
+}
+            ).addTo(marker_cluster_edc733f42c0e7ca77888c14a961069fe);
+        
+    
+        var popup_7689a2ca7c395c732fe281f704799f38 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_e892205dbd842543df1f7f5a94c409ec = $(`<div id="html_e892205dbd842543df1f7f5a94c409ec" style="width: 100.0%; height: 100.0%;"><b>소쩍새</b><br>천연기념물: 324-6<br>접수번호: 2025-0740<br>행정구: 울주군<br>발견 주소: 울산광역시 울주군 삼남읍 교동리 1678<br>구조 결과: 방생</div>`)[0];
+                popup_7689a2ca7c395c732fe281f704799f38.setContent(html_e892205dbd842543df1f7f5a94c409ec);
+            
+        
+
+        marker_3819d1de6dc4e70bffea4a25f6c8301f.bindPopup(popup_7689a2ca7c395c732fe281f704799f38)
+        ;
+
+        
+    
+    
+            marker_cluster_edc733f42c0e7ca77888c14a961069fe.addTo(map_0bb62a4a532b8efde1d1d04de195df29);
+        
+    
+            var heat_map_7b1535fd2a8fbcebaa2519865a00104a = L.heatLayer(
+                [[35.48338889, 129.42366667, 1], [35.5385, 129.25333333, 1], [35.58861111, 129.29391667, 1], [35.53302778, 129.43136111, 1], [35.63794444, 129.33894444, 1], [35.53216667, 129.29227778, 1], [35.54383333, 129.10422222, 1]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 18,
+  "blur": 14,
+}
+            );
+        
+    
+            heat_map_7b1535fd2a8fbcebaa2519865a00104a.addTo(map_0bb62a4a532b8efde1d1d04de195df29);
+        
+</script>
+</html>

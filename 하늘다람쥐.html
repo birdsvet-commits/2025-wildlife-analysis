@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_11548de5c7099fd2e00c4f6aa856bd63 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_11548de5c7099fd2e00c4f6aa856bd63" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_11548de5c7099fd2e00c4f6aa856bd63 = L.map(
+                "map_11548de5c7099fd2e00c4f6aa856bd63",
+                {
+                    center: [35.567255556, 129.326072222],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_11548de5c7099fd2e00c4f6aa856bd63);
+
+            
+
+        
+    
+            var tile_layer_0cc400c5c13362ea222e6f7f60e0a3e4 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0cc400c5c13362ea222e6f7f60e0a3e4.addTo(map_11548de5c7099fd2e00c4f6aa856bd63);
+        
+    
+            var tile_layer_d41e33d27c0d4db0dbaa6b996067ffce = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d41e33d27c0d4db0dbaa6b996067ffce.addTo(map_11548de5c7099fd2e00c4f6aa856bd63);
+        
+    
+            var marker_cluster_b66305b996c3d40a69c1a280766f1099 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_425a3fe3e55043430db45db42d0494df = L.marker(
+                [35.53863889, 129.38838889],
+                {
+}
+            ).addTo(marker_cluster_b66305b996c3d40a69c1a280766f1099);
+        
+    
+        var popup_1082bdf394e5ac395c2d7b9f6df11682 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_5daf35470fa21d560c897638a3280f7a = $(`<div id="html_5daf35470fa21d560c897638a3280f7a" style="width: 100.0%; height: 100.0%;"><b>하늘다람쥐</b><br>천연기념물: 328<br>접수번호: 2025-0246<br>행정구: 북구<br>발견 주소: 울산광역시 북구 양정동 749-2<br>구조 결과: 방생</div>`)[0];
+                popup_1082bdf394e5ac395c2d7b9f6df11682.setContent(html_5daf35470fa21d560c897638a3280f7a);
+            
+        
+
+        marker_425a3fe3e55043430db45db42d0494df.bindPopup(popup_1082bdf394e5ac395c2d7b9f6df11682)
+        ;
+
+        
+    
+    
+            var marker_1e7ebb67b129cf2006a48d3f718bc349 = L.marker(
+                [35.54586111, 129.42761111],
+                {
+}
+            ).addTo(marker_cluster_b66305b996c3d40a69c1a280766f1099);
+        
+    
+        var popup_7021eccf9abd57ee7ea78f821ff39dc1 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_717afd1ab096cea52807543b25ec6f36 = $(`<div id="html_717afd1ab096cea52807543b25ec6f36" style="width: 100.0%; height: 100.0%;"><b>하늘다람쥐</b><br>천연기념물: 328<br>접수번호: 2025-0405<br>행정구: 동구<br>발견 주소: 울산광역시 동구 남목12길 17<br>구조 결과: DOA</div>`)[0];
+                popup_7021eccf9abd57ee7ea78f821ff39dc1.setContent(html_717afd1ab096cea52807543b25ec6f36);
+            
+        
+
+        marker_1e7ebb67b129cf2006a48d3f718bc349.bindPopup(popup_7021eccf9abd57ee7ea78f821ff39dc1)
+        ;
+
+        
+    
+    
+            var marker_0211c57bafe15514dca259a43e86c598 = L.marker(
+                [35.52783333, 129.39758333],
+                {
+}
+            ).addTo(marker_cluster_b66305b996c3d40a69c1a280766f1099);
+        
+    
+        var popup_81058963b8eebc50a9454d8765b324d7 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_5918feb28c21b07a63c5e34f57a7dc0e = $(`<div id="html_5918feb28c21b07a63c5e34f57a7dc0e" style="width: 100.0%; height: 100.0%;"><b>하늘다람쥐</b><br>천연기념물: 328<br>접수번호: 2025-0493<br>행정구: 북구<br>발견 주소: 울산광역시 북구 염포로 749<br>구조 결과: 방생</div>`)[0];
+                popup_81058963b8eebc50a9454d8765b324d7.setContent(html_5918feb28c21b07a63c5e34f57a7dc0e);
+            
+        
+
+        marker_0211c57bafe15514dca259a43e86c598.bindPopup(popup_81058963b8eebc50a9454d8765b324d7)
+        ;
+
+        
+    
+    
+            var marker_6a23b30bfa1f111f30a27e5be87f9acc = L.marker(
+                [35.63138889, 129.33686111],
+                {
+}
+            ).addTo(marker_cluster_b66305b996c3d40a69c1a280766f1099);
+        
+    
+        var popup_821308d640e2de5b4a31df4294225521 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_03ea3ad6d38545ef0b7df47c3c08383f = $(`<div id="html_03ea3ad6d38545ef0b7df47c3c08383f" style="width: 100.0%; height: 100.0%;"><b>하늘다람쥐</b><br>천연기념물: 328<br>접수번호: 2025-0862<br>행정구: 북구<br>발견 주소: 울산광역시 북구 천곡동 410-1<br>구조 결과: DOA</div>`)[0];
+                popup_821308d640e2de5b4a31df4294225521.setContent(html_03ea3ad6d38545ef0b7df47c3c08383f);
+            
+        
+
+        marker_6a23b30bfa1f111f30a27e5be87f9acc.bindPopup(popup_821308d640e2de5b4a31df4294225521)
+        ;
+
+        
+    
+    
+            var marker_358aac847875b07d87c9c85a06a26deb = L.marker(
+                [35.59255556, 129.07991667],
+                {
+}
+            ).addTo(marker_cluster_b66305b996c3d40a69c1a280766f1099);
+        
+    
+        var popup_1377a9f8d35c94f0d01034480888e528 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_0b5276a6ad3f8779ecdfe944c40d555a = $(`<div id="html_0b5276a6ad3f8779ecdfe944c40d555a" style="width: 100.0%; height: 100.0%;"><b>하늘다람쥐</b><br>천연기념물: 328<br>접수번호: 2025-1037<br>행정구: 울주군<br>발견 주소: 울산광역시 울주군 상북면 거리 565-1<br>구조 결과: DOA</div>`)[0];
+                popup_1377a9f8d35c94f0d01034480888e528.setContent(html_0b5276a6ad3f8779ecdfe944c40d555a);
+            
+        
+
+        marker_358aac847875b07d87c9c85a06a26deb.bindPopup(popup_1377a9f8d35c94f0d01034480888e528)
+        ;
+
+        
+    
+    
+            marker_cluster_b66305b996c3d40a69c1a280766f1099.addTo(map_11548de5c7099fd2e00c4f6aa856bd63);
+        
+    
+            var heat_map_496f2b033f672e550ed393b2f8c432ed = L.heatLayer(
+                [[35.53863889, 129.38838889, 1], [35.54586111, 129.42761111, 1], [35.52783333, 129.39758333, 1], [35.63138889, 129.33686111, 1], [35.59255556, 129.07991667, 1]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 18,
+  "blur": 14,
+}
+            );
+        
+    
+            heat_map_496f2b033f672e550ed393b2f8c432ed.addTo(map_11548de5c7099fd2e00c4f6aa856bd63);
+        
+</script>
+</html>

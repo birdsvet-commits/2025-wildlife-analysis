@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5b66c517d3c162006b67d784147e118f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5b66c517d3c162006b67d784147e118f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5b66c517d3c162006b67d784147e118f = L.map(
+                "map_5b66c517d3c162006b67d784147e118f",
+                {
+                    center: [35.58347067833333, 129.30008641944445],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_5b66c517d3c162006b67d784147e118f);
+
+            
+
+        
+    
+            var tile_layer_f96ca5e2ebc82fa78c22468fa4be6284 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_f96ca5e2ebc82fa78c22468fa4be6284.addTo(map_5b66c517d3c162006b67d784147e118f);
+        
+    
+            var tile_layer_6b93767f7ddc24826d392c555500098f = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6b93767f7ddc24826d392c555500098f.addTo(map_5b66c517d3c162006b67d784147e118f);
+        
+    
+            var marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_7d401c65b69f23dc38360f5ad7df9d96 = L.marker(
+                [35.64680556, 129.44613889],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_ad56a14c64d5fff41572905dd2b79529 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_047c00f7be407f76559dd9aa0f9e4b2c = $(`<div id="html_047c00f7be407f76559dd9aa0f9e4b2c" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0008<br>행정구: 북구<br>발견 주소: 울산광역시 북구 신명동 45<br>구조 결과: DOA</div>`)[0];
+                popup_ad56a14c64d5fff41572905dd2b79529.setContent(html_047c00f7be407f76559dd9aa0f9e4b2c);
+            
+        
+
+        marker_7d401c65b69f23dc38360f5ad7df9d96.bindPopup(popup_ad56a14c64d5fff41572905dd2b79529)
+        ;
+
+        
+    
+    
+            var marker_a928d4a2c46d3e7b5bc2f93a86b356ea = L.marker(
+                [35.66219444, 129.33805556],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_a8f731e7365d88db8a2c5dfbe5718ff7 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_27842b049855f2077b67fe5ed5e94329 = $(`<div id="html_27842b049855f2077b67fe5ed5e94329" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0009<br>행정구: 북구<br>발견 주소: 울산광역시 북구 중산동 621<br>구조 결과: 안락사</div>`)[0];
+                popup_a8f731e7365d88db8a2c5dfbe5718ff7.setContent(html_27842b049855f2077b67fe5ed5e94329);
+            
+        
+
+        marker_a928d4a2c46d3e7b5bc2f93a86b356ea.bindPopup(popup_a8f731e7365d88db8a2c5dfbe5718ff7)
+        ;
+
+        
+    
+    
+            var marker_f3aca2f25c0c314c7ff765f8cc3181c5 = L.marker(
+                [35.46236111, 129.20763889],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_53ba0c4438f9f720fa9fbc316acdbdb9 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_90798dc5d0d3f1e4d7018efe0100b2ea = $(`<div id="html_90798dc5d0d3f1e4d7018efe0100b2ea" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0041<br>행정구: 울주군<br>발견 주소: 울산광역시 울주군 웅촌면 새초천길 5<br>구조 결과: 안락사</div>`)[0];
+                popup_53ba0c4438f9f720fa9fbc316acdbdb9.setContent(html_90798dc5d0d3f1e4d7018efe0100b2ea);
+            
+        
+
+        marker_f3aca2f25c0c314c7ff765f8cc3181c5.bindPopup(popup_53ba0c4438f9f720fa9fbc316acdbdb9)
+        ;
+
+        
+    
+    
+            var marker_a5929da30121b30df3ba2f38772baa8a = L.marker(
+                [35.57772222, 129.4405],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_0e904d6c21c4800c724bb7fd1a98fc59 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_7c78fc699441454a1d90fb0333ea9113 = $(`<div id="html_7c78fc699441454a1d90fb0333ea9113" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0069<br>행정구: 북구<br>발견 주소: 울산광역시 북구 황토전길 245<br>구조 결과: DOA</div>`)[0];
+                popup_0e904d6c21c4800c724bb7fd1a98fc59.setContent(html_7c78fc699441454a1d90fb0333ea9113);
+            
+        
+
+        marker_a5929da30121b30df3ba2f38772baa8a.bindPopup(popup_0e904d6c21c4800c724bb7fd1a98fc59)
+        ;
+
+        
+    
+    
+            var marker_17b55331c317d37221e1a21ee0e90d48 = L.marker(
+                [35.58788889, 129.34605556],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_fb85a2c02f21bb5e7e1ecc2bdae47fd0 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_143d4637c805f38293b1268aadfb370b = $(`<div id="html_143d4637c805f38293b1268aadfb370b" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0154<br>행정구: 중구<br>발견 주소: 울산광역시 중구 장현동 180-1<br>구조 결과: 폐사체</div>`)[0];
+                popup_fb85a2c02f21bb5e7e1ecc2bdae47fd0.setContent(html_143d4637c805f38293b1268aadfb370b);
+            
+        
+
+        marker_17b55331c317d37221e1a21ee0e90d48.bindPopup(popup_fb85a2c02f21bb5e7e1ecc2bdae47fd0)
+        ;
+
+        
+    
+    
+            var marker_0ebdb9621b52a674d25f069c93908ab8 = L.marker(
+                [35.49561111, 129.238],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_e838f384099112b057a2ecdd64083eb9 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_aab38478f2ce567069241c84e77ee661 = $(`<div id="html_aab38478f2ce567069241c84e77ee661" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0174<br>행정구: 울주군<br>발견 주소: 울산광역시 울주군 청량읍 삼정리 755-22<br>구조 결과: 폐사</div>`)[0];
+                popup_e838f384099112b057a2ecdd64083eb9.setContent(html_aab38478f2ce567069241c84e77ee661);
+            
+        
+
+        marker_0ebdb9621b52a674d25f069c93908ab8.bindPopup(popup_e838f384099112b057a2ecdd64083eb9)
+        ;
+
+        
+    
+    
+            var marker_98219f959118d3f6ef3c5d8a76fe0aa2 = L.marker(
+                [35.56713889, 129.33908333],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_02a0039ed08fbf3be9665f4c76cf20b9 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_8c788103743b659f70e26529920aec89 = $(`<div id="html_8c788103743b659f70e26529920aec89" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0349<br>행정구: 중구<br>발견 주소: 울산광역시 중구 약사동 612-38<br>구조 결과: 방생</div>`)[0];
+                popup_02a0039ed08fbf3be9665f4c76cf20b9.setContent(html_8c788103743b659f70e26529920aec89);
+            
+        
+
+        marker_98219f959118d3f6ef3c5d8a76fe0aa2.bindPopup(popup_02a0039ed08fbf3be9665f4c76cf20b9)
+        ;
+
+        
+    
+    
+            var marker_c6be1782f83c632f0eb277b7e14b747d = L.marker(
+                [35.53994444, 129.31247222],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_13f98d3d6d6bd6203ce0062351915080 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_eee57901ee671fb222a9f615d4d58251 = $(`<div id="html_eee57901ee671fb222a9f615d4d58251" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0387<br>행정구: 남구<br>발견 주소: 울산광역시 남구 신정동 582-2<br>구조 결과: 방생</div>`)[0];
+                popup_13f98d3d6d6bd6203ce0062351915080.setContent(html_eee57901ee671fb222a9f615d4d58251);
+            
+        
+
+        marker_c6be1782f83c632f0eb277b7e14b747d.bindPopup(popup_13f98d3d6d6bd6203ce0062351915080)
+        ;
+
+        
+    
+    
+            var marker_9de7e770971dea22bbfbb0c01b3801eb = L.marker(
+                [35.54502778, 129.31633333],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_04aa3f394a49cd586bbeec538fb4e196 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_ad4260427e1868231f63abc60ad14852 = $(`<div id="html_ad4260427e1868231f63abc60ad14852" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0394<br>행정구: 남구<br>발견 주소: 울산광역시 남구 월평로103번길 18<br>구조 결과: 방생</div>`)[0];
+                popup_04aa3f394a49cd586bbeec538fb4e196.setContent(html_ad4260427e1868231f63abc60ad14852);
+            
+        
+
+        marker_9de7e770971dea22bbfbb0c01b3801eb.bindPopup(popup_04aa3f394a49cd586bbeec538fb4e196)
+        ;
+
+        
+    
+    
+            var marker_bc5e4ed773f032368e8450d08357099b = L.marker(
+                [35.54547222, 129.31066667],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_1356082de9a967a07dd642a3c1ed2ba3 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_569f8314dfc161a977a55c58d056dd2a = $(`<div id="html_569f8314dfc161a977a55c58d056dd2a" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0400<br>행정구: 남구<br>발견 주소: 울산광역시 남구 신정동 480-4<br>구조 결과: 방생</div>`)[0];
+                popup_1356082de9a967a07dd642a3c1ed2ba3.setContent(html_569f8314dfc161a977a55c58d056dd2a);
+            
+        
+
+        marker_bc5e4ed773f032368e8450d08357099b.bindPopup(popup_1356082de9a967a07dd642a3c1ed2ba3)
+        ;
+
+        
+    
+    
+            var marker_eff91a0ada8fe5c98e14fa2947857b0f = L.marker(
+                [35.54552778, 129.31094444],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_53ad231e94e28c9793c384e71bbba15e = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_9efde417c332c755de5f7324a876b057 = $(`<div id="html_9efde417c332c755de5f7324a876b057" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0403<br>행정구: 남구<br>발견 주소: 울산광역시 남구 신정동 485-18<br>구조 결과: 안락사</div>`)[0];
+                popup_53ad231e94e28c9793c384e71bbba15e.setContent(html_9efde417c332c755de5f7324a876b057);
+            
+        
+
+        marker_eff91a0ada8fe5c98e14fa2947857b0f.bindPopup(popup_53ad231e94e28c9793c384e71bbba15e)
+        ;
+
+        
+    
+    
+            var marker_c5a94f444054aadea368b7da29b3c8d0 = L.marker(
+                [35.56525, 129.19525],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_4e7b7897eeb6a5f51298baa4e9769f89 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_ac280b0f372c83ca112602f8327f3cb5 = $(`<div id="html_ac280b0f372c83ca112602f8327f3cb5" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0416<br>행정구: 울주군<br>발견 주소: 울산광역시 울주군 언양읍 구수리 65-4<br>구조 결과: 방생</div>`)[0];
+                popup_4e7b7897eeb6a5f51298baa4e9769f89.setContent(html_ac280b0f372c83ca112602f8327f3cb5);
+            
+        
+
+        marker_c5a94f444054aadea368b7da29b3c8d0.bindPopup(popup_4e7b7897eeb6a5f51298baa4e9769f89)
+        ;
+
+        
+    
+    
+            var marker_3811140e19337260989b9674a1de8254 = L.marker(
+                [35.57566667, 129.32008333],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_89c2e8a2fc074884a412324ab5f06d98 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_2fe0c7c21bb6162bf1ab48f55f133583 = $(`<div id="html_2fe0c7c21bb6162bf1ab48f55f133583" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0424<br>행정구: 중구<br>발견 주소: 울산광역시 중구 성안동 501-1<br>구조 결과: 방생</div>`)[0];
+                popup_89c2e8a2fc074884a412324ab5f06d98.setContent(html_2fe0c7c21bb6162bf1ab48f55f133583);
+            
+        
+
+        marker_3811140e19337260989b9674a1de8254.bindPopup(popup_89c2e8a2fc074884a412324ab5f06d98)
+        ;
+
+        
+    
+    
+            var marker_129442fe49f2b5068ff0a37ced9029de = L.marker(
+                [35.57408333, 129.30819444],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_cf67e96ba9aac84c551fb7c29b921e43 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_8d60cd2be381ac99af487322cf5ae149 = $(`<div id="html_8d60cd2be381ac99af487322cf5ae149" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0452<br>행정구: 중구<br>발견 주소: 울산광역시 중구 성안동 871-4<br>구조 결과: 방생</div>`)[0];
+                popup_cf67e96ba9aac84c551fb7c29b921e43.setContent(html_8d60cd2be381ac99af487322cf5ae149);
+            
+        
+
+        marker_129442fe49f2b5068ff0a37ced9029de.bindPopup(popup_cf67e96ba9aac84c551fb7c29b921e43)
+        ;
+
+        
+    
+    
+            var marker_0f1efe46b991d592eb4b625e45772933 = L.marker(
+                [35.88444444, 129.22180556],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_fae7e29598e7a5b0d7cd3a3026f3ddd5 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_f1e4a60dd6016a515c1528a507d121f7 = $(`<div id="html_f1e4a60dd6016a515c1528a507d121f7" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0482<br>행정구: 기타<br>발견 주소: 경상북도 경주시 황성동 1163<br>구조 결과: 방생</div>`)[0];
+                popup_fae7e29598e7a5b0d7cd3a3026f3ddd5.setContent(html_f1e4a60dd6016a515c1528a507d121f7);
+            
+        
+
+        marker_0f1efe46b991d592eb4b625e45772933.bindPopup(popup_fae7e29598e7a5b0d7cd3a3026f3ddd5)
+        ;
+
+        
+    
+    
+            var marker_d2f2a84b646f38cbff0d54e4a191a656 = L.marker(
+                [35.53513889, 129.29572222],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_2a41cda308226bddb1419eb4d7f49306 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_c6d623b1bdba52e4b6cce8f606857467 = $(`<div id="html_c6d623b1bdba52e4b6cce8f606857467" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0497<br>행정구: 남구<br>발견 주소: 울산광역시 남구 옥동 154-17번지 하동 1층<br>구조 결과: 방생</div>`)[0];
+                popup_2a41cda308226bddb1419eb4d7f49306.setContent(html_c6d623b1bdba52e4b6cce8f606857467);
+            
+        
+
+        marker_d2f2a84b646f38cbff0d54e4a191a656.bindPopup(popup_2a41cda308226bddb1419eb4d7f49306)
+        ;
+
+        
+    
+    
+            var marker_aa40ade180f781b2b309f049aee55845 = L.marker(
+                [35.64097222, 129.36216667],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_3eb3aef720811bd7bc24792b74c59140 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_5840e4ef43b41db965a8c5bbe213d762 = $(`<div id="html_5840e4ef43b41db965a8c5bbe213d762" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-0633<br>행정구: 북구<br>발견 주소: 울산광역시 북구 매곡동 289-1<br>구조 결과: DOA</div>`)[0];
+                popup_3eb3aef720811bd7bc24792b74c59140.setContent(html_5840e4ef43b41db965a8c5bbe213d762);
+            
+        
+
+        marker_aa40ade180f781b2b309f049aee55845.bindPopup(popup_3eb3aef720811bd7bc24792b74c59140)
+        ;
+
+        
+    
+    
+            var marker_b2ac42fc4780f2c4eb566393894e84fa = L.marker(
+                [35.55122222, 129.09244444],
+                {
+}
+            ).addTo(marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8);
+        
+    
+        var popup_7a5e905f2f989708afe93a2d8405a879 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_df6e96a83b139ad3809cfcc616bd79a8 = $(`<div id="html_df6e96a83b139ad3809cfcc616bd79a8" style="width: 100.0%; height: 100.0%;"><b>황조롱이</b><br>천연기념물: 323-8<br>접수번호: 2025-1013<br>행정구: 울주군<br>발견 주소: 울산광역시 울주군 상북면 등억알프스리 16-3<br>구조 결과: 방생</div>`)[0];
+                popup_7a5e905f2f989708afe93a2d8405a879.setContent(html_df6e96a83b139ad3809cfcc616bd79a8);
+            
+        
+
+        marker_b2ac42fc4780f2c4eb566393894e84fa.bindPopup(popup_7a5e905f2f989708afe93a2d8405a879)
+        ;
+
+        
+    
+    
+            marker_cluster_0c2778fa6a17f33b92bbd4a853dfb9c8.addTo(map_5b66c517d3c162006b67d784147e118f);
+        
+    
+            var heat_map_95a7f981a458146fd6ed8a0f5bcd79bc = L.heatLayer(
+                [[35.64680556, 129.44613889, 1], [35.66219444, 129.33805556, 1], [35.46236111, 129.20763889, 1], [35.57772222, 129.4405, 1], [35.58788889, 129.34605556, 1], [35.49561111, 129.238, 1], [35.56713889, 129.33908333, 1], [35.53994444, 129.31247222, 1], [35.54502778, 129.31633333, 1], [35.54547222, 129.31066667, 1], [35.54552778, 129.31094444, 1], [35.56525, 129.19525, 1], [35.57566667, 129.32008333, 1], [35.57408333, 129.30819444, 1], [35.88444444, 129.22180556, 1], [35.53513889, 129.29572222, 1], [35.64097222, 129.36216667, 1], [35.55122222, 129.09244444, 1]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 18,
+  "blur": 14,
+}
+            );
+        
+    
+            heat_map_95a7f981a458146fd6ed8a0f5bcd79bc.addTo(map_5b66c517d3c162006b67d784147e118f);
+        
+</script>
+</html>

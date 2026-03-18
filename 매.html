@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f7025b70228c6a6608b35d29419180be {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f7025b70228c6a6608b35d29419180be" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f7025b70228c6a6608b35d29419180be = L.map(
+                "map_f7025b70228c6a6608b35d29419180be",
+                {
+                    center: [35.589180555, 129.30586111],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_f7025b70228c6a6608b35d29419180be);
+
+            
+
+        
+    
+            var tile_layer_d9794a6a915db25ab50dc6d0a5f9b868 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d9794a6a915db25ab50dc6d0a5f9b868.addTo(map_f7025b70228c6a6608b35d29419180be);
+        
+    
+            var tile_layer_088ff108ddf8ca115029d2c6f89c7d8d = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_088ff108ddf8ca115029d2c6f89c7d8d.addTo(map_f7025b70228c6a6608b35d29419180be);
+        
+    
+            var marker_cluster_a6aa47deb530463e7bf4bb083ce65a5c = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_1a597cb053e243b43f09c8bbe8b18dc1 = L.marker(
+                [35.571, 129.24211111],
+                {
+}
+            ).addTo(marker_cluster_a6aa47deb530463e7bf4bb083ce65a5c);
+        
+    
+        var popup_d713fcf8bc40189e34b4b879de5a1045 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_484c4372e4634e3f0d4f659a69bb75b0 = $(`<div id="html_484c4372e4634e3f0d4f659a69bb75b0" style="width: 100.0%; height: 100.0%;"><b>매</b><br>천연기념물: 323-7<br>접수번호: 2025-0130<br>행정구: 울주군<br>발견 주소: 울산광역시 울주군 범서읍 구영리 801-13<br>구조 결과: 방생</div>`)[0];
+                popup_d713fcf8bc40189e34b4b879de5a1045.setContent(html_484c4372e4634e3f0d4f659a69bb75b0);
+            
+        
+
+        marker_1a597cb053e243b43f09c8bbe8b18dc1.bindPopup(popup_d713fcf8bc40189e34b4b879de5a1045)
+        ;
+
+        
+    
+    
+            var marker_2639fedbb0ab012dbc2023f41eb33af2 = L.marker(
+                [35.60736111, 129.36961111],
+                {
+}
+            ).addTo(marker_cluster_a6aa47deb530463e7bf4bb083ce65a5c);
+        
+    
+        var popup_2b8763ccc8c927e542b59e5bd784fd36 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_48493c2931f842eba21bd788e67a0a15 = $(`<div id="html_48493c2931f842eba21bd788e67a0a15" style="width: 100.0%; height: 100.0%;"><b>매</b><br>천연기념물: 323-7<br>접수번호: 2025-1034<br>행정구: 북구<br>발견 주소: 울산광역시 북구 송정동 215-6<br>구조 결과: 계류</div>`)[0];
+                popup_2b8763ccc8c927e542b59e5bd784fd36.setContent(html_48493c2931f842eba21bd788e67a0a15);
+            
+        
+
+        marker_2639fedbb0ab012dbc2023f41eb33af2.bindPopup(popup_2b8763ccc8c927e542b59e5bd784fd36)
+        ;
+
+        
+    
+    
+            marker_cluster_a6aa47deb530463e7bf4bb083ce65a5c.addTo(map_f7025b70228c6a6608b35d29419180be);
+        
+    
+            var heat_map_83f6c299e9706c2aa5970933bb43cc84 = L.heatLayer(
+                [[35.571, 129.24211111, 1], [35.60736111, 129.36961111, 1]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 18,
+  "blur": 14,
+}
+            );
+        
+    
+            heat_map_83f6c299e9706c2aa5970933bb43cc84.addTo(map_f7025b70228c6a6608b35d29419180be);
+        
+</script>
+</html>
